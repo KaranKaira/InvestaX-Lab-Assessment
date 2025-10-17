@@ -18,6 +18,8 @@
     padding: 10px 20px;
     color: #454545;
     border: 1px solid tomato;
+    font-family: monospace; /*used monospace to have all characters have same width*/
+    text-align: right;    /*made it align to right, */
 }
 
 .my-orders-order img{
